@@ -39,7 +39,7 @@ export function Departments() {
         <h1 id="depts-heading">الإدارات والفرق</h1>
         <p className="depts-lead">
           تعرّف على الفريق الطلابي الذي يصنع كورة: إدارات وفرق تمسك المكان
-          والتسويق والتخطيط والتشغيل والعلاقات والتقنية.
+          والتسويق والتخطيط والتشغيل والشراكات والمتحدثين والتقنية.
         </p>
       </header>
 
@@ -94,10 +94,12 @@ export function Departments() {
       >
         <div className="depts-stage-head">
           <h2>{dept.title}</h2>
-          <p className="depts-person">
-            <span>{dept.manager.role}</span>
-            <strong>{dept.manager.name}</strong>
-          </p>
+          {dept.manager && (
+            <p className="depts-person">
+              <span>{dept.manager.role}</span>
+              <strong>{dept.manager.name}</strong>
+            </p>
+          )}
           <p className="depts-stage-lead">{dept.lead}</p>
         </div>
 

@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: `الإدارات والفرق | ${BRAND.nameAr}`,
   alternates: { canonical: "/teams" },
   description:
-    "تعرّف على إدارات وفرق كورة: التصميم، التسويق، إدارة المشاريع، العمليات، العلاقات، الشراكات والمالية، والتقنية.",
+    "تعرّف على إدارات وفرق كورة: التصميم، التسويق، إدارة المشاريع، العمليات، الشراكات، المتحدثين، والتقنية.",
 };
 
 export default function TeamsPage() {
